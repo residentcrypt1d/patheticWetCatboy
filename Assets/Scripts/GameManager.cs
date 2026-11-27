@@ -117,4 +117,14 @@ public class GameManager : MonoBehaviour
     {
         kitchenItems += 1;
     }
+
+    public void CreditsScreen()
+    {
+        SceneManager.LoadScene("00_title_credits");
+    }
+    
+    public void MenuScreen()
+    {
+        SceneManager.LoadScene("00_title");
+    }
 }

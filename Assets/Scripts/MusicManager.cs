@@ -6,6 +6,8 @@ using UnityEngine.SceneManagement;
 
 public class MusicManager : MonoBehaviour
 {
+    //fix this maybe lol
+    
     [Header("----------i just learned i can do this wow----------")]
     public AudioSource myMusic;
 
